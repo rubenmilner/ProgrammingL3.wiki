@@ -39,6 +39,7 @@ CONST ENEMY_SIZE 10
 ### Bomb:
 
 BombXpos = PlayerXpos / 2
+
 BombYpos = PLayerYpos
 BombYspeed 2
 CONST BOMB_SIZE 5
