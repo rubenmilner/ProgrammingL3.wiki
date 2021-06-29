@@ -20,6 +20,7 @@ vars
   var spacePressed = false;
 
 ### Player:
+
   playerXpos
   playerYpos
   PlayerXspeed 5
@@ -28,7 +29,13 @@ vars
 
 ### Enemies:
 
+EnemyXpos
+EnemyYpos
+EnemyXspeed
+CONST ENEMY_SIZE
+
 ### Bomb:
+
 BombXpos
 BombYpos
 BombYspeed
