@@ -6,6 +6,8 @@ terrain will spawn randomly each time.
 
 vars
 
+var setUp
+
 ## ### **key codes:**
 
   const UP_KEY = 87;
