@@ -32,7 +32,7 @@ vars
 EnemyXpos
 EnemyYpos
 EnemyXspeed
-CONST ENEMY_SIZE
+CONST ENEMY_SIZE 10
 
 ### Bomb:
 
