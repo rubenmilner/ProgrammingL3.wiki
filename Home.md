@@ -6,7 +6,7 @@ terrain will spawn randomly each time.
 
 vars
 
-**key codes:**
+### **key codes:**
 
   const UP_KEY = 87;
   const DOWN_KEY = 83;
@@ -28,7 +28,7 @@ Player:
 
 Enemies:
 
-**Functions**
+### **Functions:**
 
 function PlayerDead(){
 
