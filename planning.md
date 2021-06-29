@@ -8,7 +8,7 @@ vars
 
 var setUp
 
-## ### **key codes:**
+## **key codes:**
 
   const UP_KEY = 87;
 
