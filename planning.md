@@ -1,4 +1,4 @@
-``side view bombing game
+side view bombing game
 
 get the highest score before you die.
 
