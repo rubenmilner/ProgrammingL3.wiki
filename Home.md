@@ -30,10 +30,10 @@ Enemies:
 
 **Functions**
 
-function(PlayerDead){
+function PlayerDead(){
 
 }
 
-function(EnemyDead){
+function EnemyDead(){
 
 }
