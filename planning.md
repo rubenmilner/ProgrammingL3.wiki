@@ -81,3 +81,7 @@ function EnemySpawn(){
 
 
 function bomb(){
+}
+
+function createTerrain(){
+}
