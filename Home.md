@@ -2,6 +2,8 @@ side view bombing game
 
 get the highest score before you die.
 
+terrain will spawn randomly each time.
+
 vars
 
 **key codes:**
@@ -18,9 +20,20 @@ vars
   var spacePressed = false;
 
 Player:
+  playerXpos
+  playerYpos
+  PlayerXspeed 5
+  PlayerYspeed 5
+  CONST PLAYER_SIZE 20
 
 Enemies:
 
 **Functions**
 
+function(PlayerDead){
 
+}
+
+function(EnemyDead){
+
+}
