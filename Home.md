@@ -26,9 +26,9 @@ vars
   PlayerYspeed 5
   CONST PLAYER_SIZE 20
 
-### # Enemies:
+### Enemies:
 
-### ## Bomb:
+### Bomb:
 BombXpos
 BombYpos
 BombYspeed
