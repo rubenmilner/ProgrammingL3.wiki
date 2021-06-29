@@ -6,7 +6,7 @@ terrain will spawn randomly each time.
 
 vars
 
-### **key codes:**
+## ### **key codes:**
 
   const UP_KEY = 87;
   const DOWN_KEY = 83;
@@ -19,14 +19,22 @@ vars
   var rightPressed = false;
   var spacePressed = false;
 
-Player:
+### Player:
   playerXpos
   playerYpos
   PlayerXspeed 5
   PlayerYspeed 5
   CONST PLAYER_SIZE 20
 
-Enemies:
+### # Enemies:
+
+### ## Bomb:
+BombXpos
+BombYpos
+BombYspeed
+CONST BOMB_SIZE 5
+
+
 
 ### **Functions:**
 
@@ -37,3 +45,10 @@ function PlayerDead(){
 function EnemyDead(){
 
 }
+
+function EnemySpawn(){
+
+}
+
+
+function bomb(){
